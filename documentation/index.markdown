@@ -81,15 +81,20 @@ You can also look at [user contributed behaviors](../documentation/cookbook/user
 
 * [Working with Silex](/documentation/cookbook/silex/working-with-silex.html)
 
+### Working with Symfony ###
+
+* [Working with Symfony (Overview)](/documentation/cookbook/symfony/)
+
 ### Working with Symfony2 ###
 
-* [Working with Symfony2 (Introduction)](/documentation/cookbook/symfony2/working-with-symfony2.html)
-* [Mastering Symfony2 Forms With Propel](/documentation/cookbook/symfony2/mastering-symfony2-forms-with-propel.html)
-* [The Symfony2 Security Component And Propel](/documentation/cookbook/symfony2/the-symfony2-security-component-and-propel.html)
+* [Working with Symfony2 (Introduction)](/documentation/cookbook/symfony/working-with-symfony2.html)
+* [Mastering Symfony2 Forms With Propel](/documentation/cookbook/symfony/mastering-symfony2-forms-with-propel.html)
+* [The Symfony2 Security Component And Propel](/documentation/cookbook/symfony/the-symfony2-security-component-and-propel.html)
 
 ### Working with Symfony 4.0 ###
-* [Working with Symfony 4.0](/documentation/cookbook/symfony4/working-with-symfony4.html)
+* [Working with Symfony 4.0](/documentation/cookbook/symfony/working-with-symfony4.html)
 
->**Tip**This is the up-to-date documentation for the last Propel version.
-> To access the old documentation, please visit
-[propelorm.org/Propel](http://propelorm.org/Propel/).
+>**Tip**This is the documentation for Perpl.
+> To access the old documentations for Propel, please visit:
+> * [propelorm.org/documentation/ (Propel2)](https://propelorm.org/documentation/).
+> * [propelorm.org/Propel/documentation/ (Propel1.x](https://propelorm.org/Propel/documentation/).
