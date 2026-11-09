@@ -17,6 +17,8 @@ As usual, you can see a full list of available commands simply running from your
 vendor/bin/perpl
 ```
 
+>**Tip**You can still call the CLI with `vendor/bin/propel`, all commands are reachable with either perpl or propel as an alias script name.
+
 Below you will some common applications for console commands and a reference of all available commands including their options. 
 
 
